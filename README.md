@@ -1,0 +1,53 @@
+# Philippe Montaclair
+
+**Consultant & Formateur IA — RAG, Agents et Automatisation**
+
+J'aide les professionnels indépendants et les PME à intégrer l'IA dans leurs pratiques métier : cabinets d'avocats, experts-comptables, médecins, artisans, services RH. Sans jargon, avec des résultats concrets.
+
+---
+
+## Ce que je construis
+
+### 🔍 RAG — Interroger vos documents en langage naturel
+Systèmes qui permettent de poser des questions à vos propres documents (contrats, textes de loi, fiches produits, procédures) et d'obtenir des réponses sourcées — sans qu'une seule donnée ne quitte votre organisation.
+
+Contrairement à un assistant IA classique qui peut inventer des informations plausibles mais fausses — ce qu'on appelle les hallucinations — le RAG ancre chaque réponse dans vos propres documents. Le système ne peut répondre qu'à partir de ce qui est réellement écrit : chaque affirmation est vérifiable, chaque source est citée.
+
+### 🤖 Agents autonomes
+Automatisation de tâches répétitives à forte valeur : veille documentaire, extraction d'information, synthèse de dossiers.
+
+### 🌐 Web scraping multi-usages
+Collecte automatisée de données sur le web, adaptable à de nombreux secteurs : veille concurrentielle, suivi de prix, agrégation d'annonces, surveillance réglementaire. Architecture modulaire, réutilisable d'un projet à l'autre.
+
+### 🔒 IA en local
+Vos données restent chez vous. Les modèles tournent sur votre machine ou votre serveur — aucune information ne transite par le cloud. Une exigence, pas une option, pour les métiers soumis au secret professionnel ou à la confidentialité.
+
+### 🎓 Formation — L'IA à portée de tous
+Je forme des personnes qui ne sont pas développeurs à comprendre et utiliser l'IA dans leur quotidien professionnel. Des sessions concrètes, adaptées à votre métier et à votre niveau — pour que l'outil serve vraiment, dès le premier jour.
+
+---
+
+## Projets
+
+| Projet | Description | Stack |
+|---|---|---|
+| [rag-droit-travail](https://github.com/philippe-montaclair/rag-droit-travail) | RAG sur le Code du travail français — questions-réponses en langage naturel avec sources légales | ChromaDB · e5-large · qwen3:8b · HyDE |
+
+*Projets en cours : RAG finance personnelle, RAG immobilier avec embeddings entraînés sur corpus métier, web scraping multi-domaines.*
+
+---
+
+## Approche
+
+- **Local d'abord** : les modèles tournent sur votre machine ou votre serveur. Vos données ne partent pas dans le cloud.
+- **Terrain avant théorie** : chaque projet part d'un vrai problème métier, pas d'une démo générique.
+- **Honnêteté sur les limites** : je documente ce qui fonctionne et ce qui ne fonctionne pas encore.
+
+---
+
+## Contact
+
+📧 [pierkymouss@mailo.com](mailto:pierkymouss@mailo.com)
+
+*Portfolio en cours de constitution — n'hésitez pas à me contacter pour échanger sur vos besoins.*
+*Bretagne (35, 44, 56) et distanciel.*
