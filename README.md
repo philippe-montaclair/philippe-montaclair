@@ -22,8 +22,8 @@ Collecte automatisée de données sur le web, adaptable à de nombreux secteurs 
 ### 🔒 IA en local
 Vos données restent chez vous. Les modèles tournent sur votre machine ou votre serveur — aucune information ne transite par le cloud. Une exigence, pas une option, pour les métiers soumis au secret professionnel ou à la confidentialité.
 
-### 🎓 Formation — L'IA à portée de tous
-Je forme des personnes qui ne sont pas développeurs à comprendre et utiliser l'IA dans leur quotidien professionnel. Des sessions concrètes, adaptées à votre métier et à votre niveau — pour que l'outil serve vraiment, dès le premier jour.
+### 🎓 Vulgarisation & accompagnement — L'IA à portée de tous
+J'aide les personnes qui ne sont pas développeurs à comprendre et utiliser l'IA dans leur quotidien professionnel. Je traduis le sujet sans jargon et j'accompagne pas à pas, à votre rythme et selon votre métier — pour que l'outil serve vraiment, dès le premier jour.
 
 ---
 
