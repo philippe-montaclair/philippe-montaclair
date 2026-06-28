@@ -1,6 +1,6 @@
 # Philippe Montaclair
 
-**Consultant & Formateur IA — RAG, Agents et Automatisation**
+**Consultant, vulgarisateur & accompagnateur en IA · RAG, Agents et Automatisation**
 
 J'aide les professionnels indépendants et les PME à intégrer l'IA dans leurs pratiques métier : cabinets d'avocats, experts-comptables, médecins, artisans, services RH. Sans jargon, avec des résultats concrets.
 
@@ -32,6 +32,7 @@ Je forme des personnes qui ne sont pas développeurs à comprendre et utiliser l
 | Projet | Description | Stack |
 |---|---|---|
 | [rag-droit-travail](https://github.com/philippe-montaclair/rag-droit-travail) | RAG sur le Code du travail français — questions-réponses en langage naturel avec sources légales | ChromaDB · e5-large · qwen3:8b · HyDE |
+| [assistant-gestion-locative](https://github.com/philippe-montaclair/assistant-gestion-locative) | RAG de droit locatif en IA locale (RGPD) — pipeline **réglé et mesuré pour le métier** (chaque paramètre adopté/reverté sur preuve : reranking adopté, hybride testé puis écarté) + gabarits de courriers et amorce d'agent à outils sous validation humaine | ChromaDB · Marsilia-FR · qwen3:8b · cross-encoder · Ollama |
 
 *Projets en cours : RAG finance personnelle, RAG immobilier avec embeddings entraînés sur corpus métier, web scraping multi-domaines.*
 
