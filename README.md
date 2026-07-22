@@ -32,9 +32,10 @@ J'aide les personnes qui ne sont pas développeurs à comprendre et utiliser l'I
 | Projet | Description | Stack |
 |---|---|---|
 | [rag-droit-travail](https://github.com/philippe-montaclair/rag-droit-travail) | RAG sur le Code du travail français — questions-réponses en langage naturel avec sources légales | ChromaDB · e5-large · qwen3:8b · HyDE |
-| [assistant-gestion-locative](https://github.com/philippe-montaclair/assistant-gestion-locative) | RAG de droit locatif en IA locale (RGPD) — pipeline **réglé et mesuré pour le métier** (chaque paramètre adopté/reverté sur preuve : reranking adopté, hybride testé puis écarté) + gabarits de courriers et amorce d'agent à outils sous validation humaine | ChromaDB · Marsilia-FR · qwen3:8b · cross-encoder · Ollama |
+| [assistant-gestion-locative](https://github.com/philippe-montaclair/assistant-gestion-locative) | RAG de droit locatif en IA locale (RGPD) — pipeline **réglé et mesuré pour le métier** (chaque paramètre adopté ou écarté sur preuve) + gabarits de courriers et amorce d'agent à outils sous validation humaine | ChromaDB · Marsilia-FR · qwen3:8b · cross-encoder · Ollama |
+| [rag-evaluation-agent](https://github.com/philippe-montaclair/rag-evaluation-agent) | Agent d'évaluation automatique de pipelines RAG (**RagEval**) — audit qualité multi-niveaux (métriques automatiques, LLM juge, revue humaine), diagnostic des scores et intégration continue | RAGAS · TruLens · Ollama · Phoenix · CI |
 
-*Projets en cours : RAG finance personnelle, RAG immobilier avec embeddings entraînés sur corpus métier, web scraping multi-domaines.*
+*Projets en cours : RAG finance personnelle, RAG immobilier avec embeddings entraînés sur corpus métier, web scraping multi-domaines, wiki métier / base de connaissances.*
 
 ---
 
