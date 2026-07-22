@@ -2,7 +2,7 @@
 
 **Consultant, vulgarisateur & accompagnateur en IA · RAG, Agents et Automatisation**
 
-J'aide les professionnels indépendants et les PME à intégrer l'IA dans leurs pratiques métier : cabinets d'avocats, experts-comptables, médecins, artisans, services RH. Sans jargon, avec des résultats concrets.
+J'aide les professionnels indépendants, les PME et les associations à intégrer l'IA dans leurs pratiques métier : cabinets d'avocats, experts-comptables, médecins, artisans, services RH, divers...  Sans jargon, avec des résultats concrets.
 
 ---
 
