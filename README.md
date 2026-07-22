@@ -27,6 +27,16 @@ J'aide les personnes qui ne sont pas développeurs à comprendre et utiliser l'I
 
 ---
 
+## Pour qui ?
+
+- **Avocats & juristes** — RAG sur un corpus de droit (travail, locatif) : réponses sourcées, article à l'appui → [rag-droit-travail](https://github.com/philippe-montaclair/rag-droit-travail), [assistant-gestion-locative](https://github.com/philippe-montaclair/assistant-gestion-locative)
+- **Services RH** — interroger conventions collectives et Code du travail en langage clair → [rag-droit-travail](https://github.com/philippe-montaclair/rag-droit-travail)
+- **Experts-comptables** — RAG sur textes fiscaux et sociaux, veille réglementaire automatisée → *en cours*
+- **Médecins & professions de santé** — assistant documentaire **100 % local** (secret médical) sur protocoles et recommandations
+- **Artisans & TPE** — automatisation de devis, veille appels d'offres, réponses clients → web scraping + agents
+
+---
+
 ## Projets
 
 | Projet | Description | Stack |
