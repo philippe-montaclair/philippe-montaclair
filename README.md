@@ -1,39 +1,42 @@
 # Philippe Montaclair
 
-**Consultant, vulgarisateur & accompagnateur en IA · RAG, Agents et Automatisation**
+**Consultant, vulgarisateur & accompagnateur en IA · RAG, évaluation et IA locale**
 
-J'aide les professionnels indépendants, les PME et les associations à intégrer l'IA dans leurs pratiques métier : cabinets d'avocats, experts-comptables, médecins, artisans, services RH, divers...  Sans jargon, avec des résultats concrets.
+J'aide les professionnels indépendants, les PME et les associations à intégrer l'IA dans leurs pratiques métier : cabinets d'avocats, experts-comptables, artisans, services RH. Sans jargon, avec des résultats mesurés.
+
+> **Ce que je publie, je le mesure — y compris quand la mesure me donne tort.**
+> Le moteur de [createur-rag](https://github.com/philippe-montaclair/createur-rag) perd contre son propre profil minimal sur le corpus d'exemple : c'est écrit dans son README, chiffres à l'appui. Le RAG de droit du travail régresse entre la v1 et la v8b : c'est dans son tableau de résultats. L'audit du RAG de droit locatif a trouvé 10 % de réponses fausses, dont deux dangereuses que la métrique automatique notait bien : c'est dans le README de RagEval.
+> Un système RAG qu'on vous vend sans ce genre de chiffres n'a pas été mesuré.
 
 ---
 
 ## Ce que je construis
 
-### 🔍 RAG — Interroger vos documents en langage naturel
-Systèmes qui permettent de poser des questions à vos propres documents (contrats, textes de loi, fiches produits, procédures) et d'obtenir des réponses sourcées — sans qu'une seule donnée ne quitte votre organisation.
+### 🔍 RAG — interroger vos documents en langage naturel
+Poser des questions à vos propres documents (contrats, textes de loi, fiches produits, procédures) et obtenir des réponses **sourcées**, sans qu'une donnée quitte votre organisation.
 
-Contrairement à un assistant IA classique qui peut inventer des informations plausibles mais fausses — ce qu'on appelle les hallucinations — le RAG ancre chaque réponse dans vos propres documents. Le système ne peut répondre qu'à partir de ce qui est réellement écrit : chaque affirmation est vérifiable, chaque source est citée.
+Contrairement à un assistant IA classique qui peut inventer des informations plausibles mais fausses — les *hallucinations* — le RAG ancre chaque réponse dans vos documents : chaque affirmation est vérifiable, chaque source est citée, et le système **refuse de répondre** quand l'information n'y est pas.
 
-### 🤖 Agents autonomes
-Automatisation de tâches répétitives à forte valeur : veille documentaire, extraction d'information, synthèse de dossiers.
+### 📏 Évaluation et audit de systèmes RAG
+Un RAG qui répond n'est pas un RAG qui répond juste. Je mesure : est-ce que le bon passage remonte ? est-ce que la réponse s'appuie dessus ? est-ce qu'elle est exacte ? Métriques automatiques pour trier, jugement humain pour décider — [RagEval](https://github.com/philippe-montaclair/rag-evaluation-agent) fait le tri, il ne remplace pas le juriste.
 
-### 🌐 Web scraping multi-usages
-Collecte automatisée de données sur le web, adaptable à de nombreux secteurs : veille concurrentielle, suivi de prix, agrégation d'annonces, surveillance réglementaire. Architecture modulaire, réutilisable d'un projet à l'autre.
+### ⚙️ Réglage métier par métier, sur preuve
+Les bons réglages d'un RAG dépendent des documents du métier. Sur le droit locatif, le reranking fait passer le bon passage en tête dans 10 → 17 cas sur 22 ; sur un corpus d'atelier, le même reranking ne fait rien gagner et coûte des secondes. On ne copie pas un réglage d'un métier à l'autre : on le remesure, et on garde ce qui prouve un gain.
 
 ### 🔒 IA en local
-Vos données restent chez vous. Les modèles tournent sur votre machine ou votre serveur — aucune information ne transite par le cloud. Une exigence, pas une option, pour les métiers soumis au secret professionnel ou à la confidentialité.
+Modèles et index sur votre machine ou votre serveur, via Ollama. Aucun appel sortant. Pour les métiers soumis au secret professionnel ou à la confidentialité, c'est une exigence métier traduite en architecture, pas un argument marketing.
 
-### 🎓 Vulgarisation & accompagnement — L'IA à portée de tous
-J'aide les personnes qui ne sont pas développeurs à comprendre et utiliser l'IA dans leur quotidien professionnel. Je traduis le sujet sans jargon et j'accompagne pas à pas, à votre rythme et selon votre métier — pour que l'outil serve vraiment, dès le premier jour.
+### 🎓 Vulgarisation & accompagnement
+J'aide les personnes qui ne sont pas développeurs à comprendre et utiliser l'IA dans leur quotidien professionnel : sans jargon, pas à pas, à leur rythme et selon leur métier.
 
 ---
 
 ## Pour qui ?
 
-- **Avocats & juristes** — RAG sur un corpus de droit (travail, locatif) : réponses sourcées, article à l'appui → [rag-droit-travail](https://github.com/philippe-montaclair/rag-droit-travail), [assistant-gestion-locative](https://github.com/philippe-montaclair/assistant-gestion-locative)
+- **Avocats & juristes** — RAG sur un corpus de droit, réponses sourcées article à l'appui, et un dispositif d'audit qui mesure ce que le système se trompe → [assistant-gestion-locative](https://github.com/philippe-montaclair/assistant-gestion-locative), [rag-droit-travail](https://github.com/philippe-montaclair/rag-droit-travail), [rag-evaluation-agent](https://github.com/philippe-montaclair/rag-evaluation-agent)
 - **Services RH** — interroger conventions collectives et Code du travail en langage clair → [rag-droit-travail](https://github.com/philippe-montaclair/rag-droit-travail)
-- **Experts-comptables** — RAG sur textes fiscaux et sociaux, veille réglementaire automatisée → *en cours*
-- **Médecins & professions de santé** — assistant documentaire **100 % local** (secret médical) sur protocoles et recommandations
-- **Artisans & TPE** — automatisation de devis, veille appels d'offres, réponses clients → web scraping + agents
+- **Artisans & TPE** — interroger notices, procédures et registres d'atelier ; le corpus d'exemple livré avec le moteur est exactement ce cas → [createur-rag](https://github.com/philippe-montaclair/createur-rag)
+- **Formation** — un tuteur qui répond à partir du support de cours et de rien d'autre, monté sur le même moteur → [createur-rag](https://github.com/philippe-montaclair/createur-rag)
 
 ---
 
@@ -41,25 +44,26 @@ J'aide les personnes qui ne sont pas développeurs à comprendre et utiliser l'I
 
 | Projet | Description | Stack |
 |---|---|---|
-| [rag-droit-travail](https://github.com/philippe-montaclair/rag-droit-travail) | RAG sur le Code du travail français — questions-réponses en langage naturel avec sources légales | ChromaDB · e5-large · qwen3:8b · HyDE |
-| [assistant-gestion-locative](https://github.com/philippe-montaclair/assistant-gestion-locative) | RAG de droit locatif en IA locale (RGPD) — pipeline **réglé et mesuré pour le métier** (chaque paramètre adopté ou écarté sur preuve) + gabarits de courriers et amorce d'agent à outils sous validation humaine | ChromaDB · Marsilia-FR · qwen3:8b · cross-encoder · Ollama |
-| [rag-evaluation-agent](https://github.com/philippe-montaclair/rag-evaluation-agent) | Agent d'évaluation automatique de pipelines RAG (**RagEval**) — audit qualité multi-niveaux (métriques automatiques, LLM juge, revue humaine), diagnostic des scores et intégration continue. **Éprouvé sur l'audit du RAG de droit locatif** ci-dessus | RAGAS · TruLens · Ollama · Phoenix · CI |
+| [**createur-rag**](https://github.com/philippe-montaclair/createur-rag) | **Le moteur actuel.** RAG local générique : 11 briques, trois profils assemblables en YAML, chaîne de mesure intégrée et mémoire des réglages. Corpus d'exemple exécutable, 25 questions d'évaluation, 271 contrôles automatisés. | ChromaDB · Ollama · BM25 + RRF · cross-encoder · RAGAS |
+| [rag-evaluation-agent](https://github.com/philippe-montaclair/rag-evaluation-agent) | Agent d'évaluation de pipelines RAG (**RagEval**) — trois niveaux (métriques automatiques → LLM juge → revue humaine), mémento de diagnostic des scores, CI. **Éprouvé sur l'audit du RAG de droit locatif ci-dessous.** | RAGAS · Ollama · Phoenix · Prometheus/Grafana · CI |
+| [assistant-gestion-locative](https://github.com/philippe-montaclair/assistant-gestion-locative) | *Prototype métier — droit locatif.* Pipeline réglé et mesuré sur 22 questions : chaque paramètre adopté ou reverté sur preuve. Gabarits de courriers + harnais à outils sous validation humaine. | ChromaDB · Marsilia-FR · qwen3:8b · cross-encoder |
+| [rag-droit-travail](https://github.com/philippe-montaclair/rag-droit-travail) | *Prototype métier — droit du travail.* Le premier : 17 articles du Code du travail, séparation stricte dev/test, huit versions mesurées dont la dernière régresse. | ChromaDB · e5-large · qwen3:8b · HyDE |
 
-*Projets en cours : RAG finance personnelle, RAG immobilier avec embeddings entraînés sur corpus métier, web scraping multi-domaines, wiki métier / base de connaissances.*
+Les deux prototypes métier sont conservés en l'état : ils sont la trace de la méthode dont `createur-rag` est le moteur généralisé.
+
+**Chantiers en cours, pas encore publics :** RAG finance personnelle · RAG immobilier avec embeddings entraînés sur corpus métier · collecte web multi-domaines · wiki métier / base de connaissances.
 
 ---
 
 ## Approche
 
-- **Local d'abord** : les modèles tournent sur votre machine ou votre serveur. Vos données ne partent pas dans le cloud.
+- **Local d'abord** : les modèles tournent chez vous. Vos données ne partent pas dans le cloud.
 - **Terrain avant théorie** : chaque projet part d'un vrai problème métier, pas d'une démo générique.
-- **Honnêteté sur les limites** : je documente ce qui fonctionne et ce qui ne fonctionne pas encore.
+- **La mesure décide** : un réglage qui ne prouve pas de gain sur vos documents ne reste pas dans la chaîne.
+- **Le dernier mot est humain** : sur un sujet juridique, médical ou financier, le système trie et documente — il ne valide pas.
 
 ---
 
 ## Contact
 
-📧 [pierkymouss@mailo.com](mailto:pierkymouss@mailo.com)
-
-*Portfolio en cours de constitution — n'hésitez pas à me contacter pour échanger sur vos besoins.*
-*Bretagne (35, 44, 56) et distanciel.*
+📧 [pierkymouss@mailo.com](mailto:pierkymouss@mailo.com) — Bretagne (35, 56), Loire-Atlantique (44) et distanciel.
