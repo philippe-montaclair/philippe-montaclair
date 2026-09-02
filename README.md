@@ -6,7 +6,8 @@ J'aide les professionnels indépendants, les PME et les associations à intégre
 
 > **Ce que je publie, je le mesure — y compris quand la mesure me donne tort.**
 > Le moteur de [createur-rag](https://github.com/philippe-montaclair/createur-rag) perd contre son propre profil minimal sur le corpus d'exemple : c'est écrit dans son README, chiffres à l'appui. Le RAG de droit du travail régresse entre la v1 et la v8b : c'est dans son tableau de résultats. L'audit du RAG de droit locatif a trouvé 10 % de réponses fausses, dont deux dangereuses que la métrique automatique notait bien : c'est dans le README de RagEval.
-> Un système RAG qu'on vous vend sans ce genre de chiffres n'a pas été mesuré.
+> Le correcteur de [moteur-cartes](https://github.com/philippe-montaclair/moteur-cartes) notait « correct » une réponse fausse sur une carte livrée : trouvé **après** la publication du dépôt, en écrivant sa démonstration, et écrit dans son README avec sa date.
+> Un système qu'on vous vend sans ce genre de chiffres n'a pas été mesuré.
 
 ---
 
@@ -23,6 +24,19 @@ Un RAG qui répond n'est pas un RAG qui répond juste. Je mesure : est-ce que le
 ### ⚙️ Réglage métier par métier, sur preuve
 Les bons réglages d'un RAG dépendent des documents du métier. Sur le droit locatif, le reranking fait passer le bon passage en tête dans 10 → 17 cas sur 22 ; sur un corpus d'atelier, le même reranking ne fait rien gagner et coûte des secondes. On ne copie pas un réglage d'un métier à l'autre : on le remesure, et on garde ce qui prouve un gain.
 
+### 🧪 Contrôler ce qu'un modèle produit, avant de le livrer
+Un modèle produit sans difficulté deux cents questions **plausibles** ; il ne
+produit pas deux cents questions **exactes**. Sur un lot rédigé avec
+application, le taux mesuré de contenu fautif était de 2 % — soit, à l'échelle
+d'un catalogue, des dizaines d'erreurs découvertes une par une par les
+utilisateurs. [moteur-cartes](https://github.com/philippe-montaclair/moteur-cartes)
+est la réponse à ce problème : treize vérificateurs déterministes ou
+adversariaux, et une mesure psychométrique de la qualité des questions sur les
+réponses réellement données. C'est le même métier que l'évaluation d'un RAG,
+pris par l'autre bout — au lieu de mesurer si une réponse *récupérée* est
+fidèle à ses sources, on mesure si un contenu *généré* est juste avant qu'il
+parte chez le client.
+
 ### 🔒 IA en local
 Modèles et index sur votre machine ou votre serveur. Aucun appel sortant. Pour les métiers soumis au secret professionnel ou à la confidentialité, c'est une exigence métier traduite en architecture, pas un argument marketing.
 
@@ -38,7 +52,7 @@ J'aide les personnes qui ne sont pas développeurs à comprendre et utiliser l'I
 - **Avocats & juristes** — RAG sur un corpus de droit, réponses sourcées article à l'appui, et un dispositif d'audit qui mesure ce que le système se trompe → [assistant-gestion-locative](https://github.com/philippe-montaclair/assistant-gestion-locative), [rag-droit-travail](https://github.com/philippe-montaclair/rag-droit-travail), [rag-evaluation-agent](https://github.com/philippe-montaclair/rag-evaluation-agent)
 - **Services RH** — interroger conventions collectives et Code du travail en langage clair → [rag-droit-travail](https://github.com/philippe-montaclair/rag-droit-travail)
 - **Artisans & TPE** — interroger notices, procédures et registres d'atelier ; le corpus d'exemple livré avec le moteur est exactement ce cas → [createur-rag](https://github.com/philippe-montaclair/createur-rag)
-- **Formation** — un tuteur qui répond à partir du support de cours et de rien d'autre, monté sur le même moteur → [createur-rag](https://github.com/philippe-montaclair/createur-rag)
+- **Formation** — un tuteur qui répond à partir du support de cours et de rien d'autre, monté sur le même moteur → [createur-rag](https://github.com/philippe-montaclair/createur-rag), et de quoi produire les questions de révision qui vont avec, contrôlées avant livraison → [moteur-cartes](https://github.com/philippe-montaclair/moteur-cartes)
 
 ---
 
@@ -50,6 +64,8 @@ J'aide les personnes qui ne sont pas développeurs à comprendre et utiliser l'I
 | [rag-evaluation-agent](https://github.com/philippe-montaclair/rag-evaluation-agent) | Agent d'évaluation de pipelines RAG (**RagEval**) — trois niveaux (métriques automatiques → LLM juge → revue humaine), mémento de diagnostic des scores, CI. **Éprouvé sur l'audit du RAG de droit locatif ci-dessous.** | RAGAS · Ollama · Phoenix · Prometheus/Grafana · CI |
 | [assistant-gestion-locative](https://github.com/philippe-montaclair/assistant-gestion-locative) | *Prototype métier — droit locatif.* Pipeline réglé et mesuré sur 22 questions : chaque paramètre adopté ou reverté sur preuve. Gabarits de courriers + harnais à outils sous validation humaine. | ChromaDB · Marsilia-FR · qwen3:8b · cross-encoder · Ollama / LM Studio |
 | [rag-droit-travail](https://github.com/philippe-montaclair/rag-droit-travail) | *Prototype métier — droit du travail.* Le premier : 17 articles du Code du travail, séparation stricte dev/test, huit versions mesurées dont la dernière régresse. | ChromaDB · e5-large · qwen3:8b · HyDE |
+
+| [**moteur-cartes**](https://github.com/philippe-montaclair/moteur-cartes) | *Outillage.* Contrôle qualité de contenu produit par un LLM : 13 vérificateurs, psychométrie (KR-20, discrimination), garde contre l'injection de prompt. Moteur de révision multi-matières où ajouter une matière ne modifie aucun `.py`. 345 cartes, 284 tests, CI. | Flask · SQLite · Ollama / LM Studio · CI |
 
 Les deux prototypes métier sont conservés en l'état : ils sont la trace de la méthode dont `createur-rag` est le moteur généralisé.
 
