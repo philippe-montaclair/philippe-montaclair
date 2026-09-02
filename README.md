@@ -24,7 +24,9 @@ Un RAG qui répond n'est pas un RAG qui répond juste. Je mesure : est-ce que le
 Les bons réglages d'un RAG dépendent des documents du métier. Sur le droit locatif, le reranking fait passer le bon passage en tête dans 10 → 17 cas sur 22 ; sur un corpus d'atelier, le même reranking ne fait rien gagner et coûte des secondes. On ne copie pas un réglage d'un métier à l'autre : on le remesure, et on garde ce qui prouve un gain.
 
 ### 🔒 IA en local
-Modèles et index sur votre machine ou votre serveur, via Ollama. Aucun appel sortant. Pour les métiers soumis au secret professionnel ou à la confidentialité, c'est une exigence métier traduite en architecture, pas un argument marketing.
+Modèles et index sur votre machine ou votre serveur. Aucun appel sortant. Pour les métiers soumis au secret professionnel ou à la confidentialité, c'est une exigence métier traduite en architecture, pas un argument marketing.
+
+Deux façons de servir le modèle, et je travaille avec les deux. **Ollama** pour faire tourner un pipeline en autonomie : c'est un service sans interface, qui se relance seul et rend la mémoire après inactivité. **LM Studio** pour choisir le modèle avant de le mettre en production : son interface affiche la RAM consommée et les jetons par seconde en direct, ce qui rend la comparaison lisible. Le harnais à outils d'[assistant-gestion-locative](https://github.com/philippe-montaclair/assistant-gestion-locative) existe dans les deux variantes, avec les mêmes garde-fous — seule la façon d'appeler le modèle change.
 
 ### 🎓 Vulgarisation & accompagnement
 J'aide les personnes qui ne sont pas développeurs à comprendre et utiliser l'IA dans leur quotidien professionnel : sans jargon, pas à pas, à leur rythme et selon leur métier.
@@ -46,7 +48,7 @@ J'aide les personnes qui ne sont pas développeurs à comprendre et utiliser l'I
 |---|---|---|
 | [**createur-rag**](https://github.com/philippe-montaclair/createur-rag) | **Le moteur actuel.** RAG local générique : 11 briques, trois profils assemblables en YAML, chaîne de mesure intégrée et mémoire des réglages. Corpus d'exemple exécutable, 25 questions d'évaluation, 271 contrôles automatisés. | ChromaDB · Ollama · BM25 + RRF · cross-encoder · RAGAS |
 | [rag-evaluation-agent](https://github.com/philippe-montaclair/rag-evaluation-agent) | Agent d'évaluation de pipelines RAG (**RagEval**) — trois niveaux (métriques automatiques → LLM juge → revue humaine), mémento de diagnostic des scores, CI. **Éprouvé sur l'audit du RAG de droit locatif ci-dessous.** | RAGAS · Ollama · Phoenix · Prometheus/Grafana · CI |
-| [assistant-gestion-locative](https://github.com/philippe-montaclair/assistant-gestion-locative) | *Prototype métier — droit locatif.* Pipeline réglé et mesuré sur 22 questions : chaque paramètre adopté ou reverté sur preuve. Gabarits de courriers + harnais à outils sous validation humaine. | ChromaDB · Marsilia-FR · qwen3:8b · cross-encoder |
+| [assistant-gestion-locative](https://github.com/philippe-montaclair/assistant-gestion-locative) | *Prototype métier — droit locatif.* Pipeline réglé et mesuré sur 22 questions : chaque paramètre adopté ou reverté sur preuve. Gabarits de courriers + harnais à outils sous validation humaine. | ChromaDB · Marsilia-FR · qwen3:8b · cross-encoder · Ollama / LM Studio |
 | [rag-droit-travail](https://github.com/philippe-montaclair/rag-droit-travail) | *Prototype métier — droit du travail.* Le premier : 17 articles du Code du travail, séparation stricte dev/test, huit versions mesurées dont la dernière régresse. | ChromaDB · e5-large · qwen3:8b · HyDE |
 
 Les deux prototypes métier sont conservés en l'état : ils sont la trace de la méthode dont `createur-rag` est le moteur généralisé.
