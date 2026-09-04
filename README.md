@@ -5,7 +5,7 @@
 J'aide les professionnels indépendants, les PME et les associations à intégrer l'IA dans leurs pratiques métier : cabinets d'avocats, experts-comptables, artisans, services RH. Sans jargon, avec des résultats mesurés.
 
 > **Ce que je publie, je le mesure — y compris quand la mesure me donne tort.**
-> Le moteur de [createur-rag](https://github.com/philippe-montaclair/createur-rag) perd contre son propre profil minimal sur le corpus d'exemple : c'est écrit dans son README, chiffres à l'appui. Le RAG de droit du travail régresse entre la v1 et la v8b : c'est dans son tableau de résultats. L'audit du RAG de droit locatif a trouvé 10 % de réponses fausses, dont deux dangereuses que la métrique automatique notait bien : c'est dans le README de RagEval.
+> Sur le corpus d'exemple, le moteur de [createur-rag](https://github.com/philippe-montaclair/createur-rag) fait moins bien que sa propre version dépouillée : les réglages qu'il ajoute lui coûtent des points. C'est écrit dans son README, chiffres à l'appui. Le RAG de droit du travail régresse entre la v1 et la v8b : c'est dans son tableau de résultats. L'audit du RAG de droit locatif a trouvé 10 % de réponses fausses, dont deux dangereuses que la métrique automatique notait bien : c'est dans le README de RagEval.
 > Le correcteur de [moteur-cartes](https://github.com/philippe-montaclair/moteur-cartes) notait « correct » une réponse fausse sur une carte livrée : trouvé **après** la publication du dépôt, en écrivant sa démonstration, et écrit dans son README avec sa date.
 > Un système qu'on vous vend sans ce genre de chiffres n'a pas été mesuré.
 
